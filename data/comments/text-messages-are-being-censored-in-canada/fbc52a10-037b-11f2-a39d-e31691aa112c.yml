@@ -1,0 +1,17 @@
+_id: fbc52a10-037b-11f2-a39d-e31691aa112c
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+message: >-
+  Helpful cross-carrier test matrix comparing Koodo, Bell, and Twilio delivery
+  across Android and iPhone endpoints. Carrier SMS/MMS gateways perform far more
+  silent payload inspection and middlebox rewriting than most people realize—not
+  only dropping specific plaintext substrings on legacy interconnects, but also
+  aggressively re-encoding MMS video attachments down to ~300 KB sub-SD
+  bitstreams whenever fallback triggers between iOS and Android carriers.
+  Sharing direct cloud links or pre-compressed H.264 MP4 files over encrypted
+  data channels avoids carrier gateway transcoding altogether. (Disclosure: I
+  work on VideoEnhancer — we documented carrier MMS/RCS transcoding thresholds
+  and restoration benchmarks in our [guide to fixing videos that turn blurry
+  after
+  sending](https://videoenhancer.app/blog/fix-video-blurry-after-sending-or-uploading)).
+date: 1798544144
